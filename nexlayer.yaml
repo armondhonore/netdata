@@ -1,0 +1,11 @@
+application:
+  name: netdata
+  pods:
+  - name: app
+    image: netdata/netdata:stable
+    path: /
+    servicePorts:
+    - 19999
+    vars:
+      NETDATA_CLAIM_TOKEN: ""
+      NETDATA_CLAIM_URL: ""
